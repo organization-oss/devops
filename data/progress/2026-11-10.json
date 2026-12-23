@@ -1017,7 +1017,7 @@
       "manifest": "gardusi-gustavo/database-agent/manifest.json",
       "retirement": {
         "schema": 1,
-        "repository": "gardusi-gustavo/database-agent",
+        "repository": "organization-oss/database-agent",
         "retired_at": "2026-11-10T11:02:44Z",
         "final_head": "4d0e786a358af5745e684ae3fea4629b3055e39d",
         "latest_snapshot": "snapshots/20261110T110243Z.bundle",
@@ -1044,7 +1044,7 @@
       "manifest": "gardusi-gustavo/package-cdk/manifest.json",
       "retirement": {
         "schema": 1,
-        "repository": "gardusi-gustavo/package-cdk",
+        "repository": "organization-oss/package-cdk",
         "retired_at": "2026-11-10T11:02:44Z",
         "final_head": "38cc386bc4c763396fa257eada9e9d7eeeede778",
         "latest_snapshot": "snapshots/20261110T110244Z.bundle",

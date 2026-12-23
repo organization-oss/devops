@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "devops",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 1,
   "kind": "application",
   "visibility": "public",
